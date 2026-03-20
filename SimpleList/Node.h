@@ -20,7 +20,7 @@ public:
     void setValue(T value) {
         this->value = value;
     }
-
+    
     Node<T>* getNext() {
         return next;
     }

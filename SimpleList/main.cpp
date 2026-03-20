@@ -4,7 +4,7 @@
 using namespace std;
 
 int main() {
-    SimpleList<int> list;
+    SimpleListC<int> list;
 
     cout << "isEmpty: " << (list.isEmpty() ? "true" : "false") << endl;
 
@@ -20,7 +20,7 @@ int main() {
     cout << "contains 20 after remove: " << (list.contains(20) ? "true" : "false") << endl;
 
     cout << "Recorriendo con iterator: ";
-    typename SimpleList<int>::Iterator it = list.iterator();
+    typename SimpleListC<int>::Iterator it = list.iterator();
 
     while (it.hasNext()) {
         cout << it.next() << " ";

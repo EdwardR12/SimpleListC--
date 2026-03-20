@@ -4,16 +4,16 @@
 #include "Node.h"
 
 template <typename T>
-class SimpleList {
+class SimpleListC {
 private:
     Node<T>* head;
 
 public:
-    SimpleList() {
+    SimpleListC() {
         head = nullptr;
     }
 
-    ~SimpleList() {
+    ~SimpleListC() {
         Node<T>* current = head;
         while (current != nullptr) {
             Node<T>* temp = current;
