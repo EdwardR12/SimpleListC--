@@ -44,15 +44,17 @@ public:
 
         if (head == nullptr) {
             head = newNode;
+            return true;
         } else {
             Node<T>* current = head;
             while (current->getNext() != nullptr) {
                 current = current->getNext();
             }
             current->setNext(newNode);
+            return true;
         }
 
-        return true;
+        return false;
     }
 
     bool remove(T value) {
